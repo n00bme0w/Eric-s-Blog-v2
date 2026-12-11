@@ -5,15 +5,18 @@
   "scripts": {
     "postinstall": "vendor-copy",
     "assets": "rimraf assets/vendor && vendor-copy",
-    "dev": "NODE_ENV=development npx @tailwindcss/cli -c ./tailwind.config.js -i ./assets/css/main.css -o ./assets/css/compiled/main.css --jit -w",
-    "build": "NODE_ENV=production npx @tailwindcss/cli -c ./tailwind.config.js -i ./assets/css/main.css -o ./assets/css/compiled/main.css --jit",
-    "dev-windows": "set NODE_ENV=development&& npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/compiled/main.css --jit -w",
-    "build-windows": "set NODE_ENV=production&& npx @tailwindcss/cli -i ./assets/css/main.css -o ./assets/css/compiled/main.css --jit",
-    "build-hugo": "hugo --minify -s exampleSite --themesDir ../.. -d ../docs --baseURL https://nunocoracao.github.io/blowfish/",
-    "example": "hugo server -E -F --minify --source exampleSite --themesDir ../.. --buildDrafts -b http://localhost/ -p 1313",
-    "example:core": "hugo server -E -F --minify --source exampleSite --themesDir ../.. --buildDrafts -b http://localhost/ -p 1313 --renderSegments core",
-    "example:production": "hugo server -E -F --minify --source exampleSite --themesDir ../.. --buildDrafts -b http://localhost/ -p 1313 -e production",
-    "lighthouse": "lhci autorun"
+    "dev": "hugo server -D",
+    "build": "hugo --minify",
+    "dev-windows": "npm run dev",
+    "build-windows": "npm run build",
+    "build-hugo": "npm run build",
+    "example": "hugo server -D",
+    "example:core": "hugo server -D",
+    "example:production": "hugo server --environment production",
+    "lighthouse": "lhci autorun",
+    "start": "hugo server",
+    "dev:css": "tailwindcss -i ./assets/css/main.css -o ./assets/css/compiled/main.css --watch",
+    "build:css": "tailwindcss -i ./assets/css/main.css -o ./assets/css/compiled/main.css --minify"
   },
   "repository": {
     "type": "git",

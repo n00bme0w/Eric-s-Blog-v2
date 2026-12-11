@@ -10,7 +10,7 @@ description: "作者简介"
 disableShare: false
 disableHLJS: false
 hideSummary: false
-searchHidden: true
+excludeFromSearch: true
 ShowReadingTime: true
 ShowBreadCrumbs: true
 ShowPostNavLinks: true

@@ -1,4 +1,4 @@
-colorScheme = "avacado"
+colorScheme = "avocado"
 defaultAppearance = "light"
 autoSwitchAppearance = true
 enableA11y = false
@@ -38,9 +38,9 @@ showScrollToTop = true
 [homepage]
 layout = "hero"
 showRecent = true
-showRecentItems = "5"
+showRecentItems = 5
 showMoreLink = true
-showMoreLinkDest = "/Eric-s-Blog-v2/posts"
+showMoreLinkDest = "posts/"
 cardView = true
 cardViewScreenWidth = true
 layoutBackgroundBlur = true
@@ -64,16 +64,16 @@ editAppendPath = true
 seriesOpened = false
 showHeadingAnchors = true
 showPagination = true
-invertPagination = ""
+invertPagination = false
 showReadingTime = true
-showTableOfContents = "Show"
+showTableOfContents = true
 showTaxonomies = true
 showCategoryOnly = false
 showAuthorsBadges = false
 showWordCount = true
 showZenMode = true
 heroStyle = "background"
-relatedContentLimit = ""
+relatedContentLimit = 6
 
 [list]
 showHero = false
@@ -87,7 +87,7 @@ showTableOfContents = false
 showCards = false
 orderByWeight = false
 groupByYear = true
-cardView = "Disable"
+cardView = false
 cardViewScreenWidth = false
 constrainItemsWidth = false
 

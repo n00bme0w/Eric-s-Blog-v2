@@ -1,3 +1,8 @@
 baseURL = 'https://noobmeow.icu/'
 languageCode = 'en-us'
-title = 'NOOBMEOW BLOG'
+title = "Eric's Blog"
+
+[module.hugoVersion]
+extended = true
+min = "0.141.0"
+max = "0.155.3"
